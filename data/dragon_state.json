@@ -8,6 +8,199 @@
     "peak_price": 0.0
   },
   "current_phase": "低位试错期",
-  "dragon_candidates": [],
-  "last_update": "20261128"
+  "dragon_candidates": [
+    {
+      "code": "000034",
+      "name": "神州数码",
+      "sector": "机器人概念",
+      "price": 23.49,
+      "streak": 2,
+      "is_high_board": false
+    },
+    {
+      "code": "002536",
+      "name": "飞龙股份",
+      "sector": "机器人概念",
+      "price": 26.86,
+      "streak": 2,
+      "is_high_board": false
+    },
+    {
+      "code": "603496",
+      "name": "恒为科技",
+      "sector": "机器人概念",
+      "price": 20.76,
+      "streak": 2,
+      "is_high_board": false
+    },
+    {
+      "code": "002272",
+      "name": "川润股份",
+      "sector": "机器人概念",
+      "price": 11.84,
+      "streak": 2,
+      "is_high_board": false
+    },
+    {
+      "code": "002403",
+      "name": "爱仕达",
+      "sector": "机器人概念",
+      "price": 10.91,
+      "streak": 2,
+      "is_high_board": false
+    },
+    {
+      "code": "002436",
+      "name": "兴森科技",
+      "sector": "机器人概念",
+      "price": 29.05,
+      "streak": 2,
+      "is_high_board": false
+    },
+    {
+      "code": "603626",
+      "name": "科森科技",
+      "sector": "机器人概念",
+      "price": 28.47,
+      "streak": 2,
+      "is_high_board": false
+    },
+    {
+      "code": "600839",
+      "name": "四川长虹",
+      "sector": "机器人概念",
+      "price": 7.29,
+      "streak": 2,
+      "is_high_board": false
+    },
+    {
+      "code": "000700",
+      "name": "模塑科技",
+      "sector": "机器人概念",
+      "price": 16.32,
+      "streak": 2,
+      "is_high_board": false
+    },
+    {
+      "code": "002164",
+      "name": "宁波东力",
+      "sector": "机器人概念",
+      "price": 25.49,
+      "streak": 2,
+      "is_high_board": false
+    },
+    {
+      "code": "002048",
+      "name": "宁波华翔",
+      "sector": "机器人概念",
+      "price": 19.4,
+      "streak": 2,
+      "is_high_board": false
+    },
+    {
+      "code": "603990",
+      "name": "麦迪科技",
+      "sector": "机器人概念",
+      "price": 20.81,
+      "streak": 2,
+      "is_high_board": false
+    },
+    {
+      "code": "605358",
+      "name": "立昂微",
+      "sector": "机器人概念",
+      "price": 29.78,
+      "streak": 2,
+      "is_high_board": false
+    },
+    {
+      "code": "603683",
+      "name": "晶华新材",
+      "sector": "机器人概念",
+      "price": 14.62,
+      "streak": 2,
+      "is_high_board": false
+    },
+    {
+      "code": "603636",
+      "name": "南威软件",
+      "sector": "华为概念",
+      "price": 7.91,
+      "streak": 2,
+      "is_high_board": false
+    },
+    {
+      "code": "600105",
+      "name": "永鼎股份",
+      "sector": "华为概念",
+      "price": 23.08,
+      "streak": 2,
+      "is_high_board": false
+    },
+    {
+      "code": "600619",
+      "name": "海立股份",
+      "sector": "芯片概念",
+      "price": 15.92,
+      "streak": 2,
+      "is_high_board": false
+    },
+    {
+      "code": "002119",
+      "name": "康强电子",
+      "sector": "芯片概念",
+      "price": 19.93,
+      "streak": 2,
+      "is_high_board": false
+    },
+    {
+      "code": "600246",
+      "name": "万通发展",
+      "sector": "芯片概念",
+      "price": 10.13,
+      "streak": 2,
+      "is_high_board": false
+    },
+    {
+      "code": "600330",
+      "name": "天通股份",
+      "sector": "芯片概念",
+      "price": 15.93,
+      "streak": 2,
+      "is_high_board": false
+    },
+    {
+      "code": "000510",
+      "name": "新金路",
+      "sector": "芯片概念",
+      "price": 8.59,
+      "streak": 2,
+      "is_high_board": false
+    },
+    {
+      "code": "600353",
+      "name": "旭光电子",
+      "sector": "东数西算(算力)",
+      "price": 18.02,
+      "streak": 2,
+      "is_high_board": false
+    },
+    {
+      "code": "600186",
+      "name": "莲花控股",
+      "sector": "东数西算(算力)",
+      "price": 10.57,
+      "streak": 2,
+      "is_high_board": false
+    },
+    {
+      "code": "603090",
+      "name": "宏盛股份",
+      "sector": "新能源汽车",
+      "price": 27.59,
+      "streak": 2,
+      "is_high_board": false
+    }
+  ],
+  "last_update": "20261201"
 }
