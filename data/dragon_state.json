@@ -8,6 +8,47 @@
     "peak_price": 0.0
   },
   "current_phase": "低位试错期",
-  "dragon_candidates": [],
-  "last_update": "20261202"
+  "dragon_candidates": [
+    {
+      "code": "002642",
+      "name": "荣联科技",
+      "sector": "国企改革",
+      "price": 12.6,
+      "streak": 2,
+      "is_high_board": false
+    },
+    {
+      "code": "600198",
+      "name": "大唐电信",
+      "sector": "国企改革",
+      "price": 7.28,
+      "streak": 2,
+      "is_high_board": false
+    },
+    {
+      "code": "002767",
+      "name": "先锋电子",
+      "sector": "华为概念",
+      "price": 16.42,
+      "streak": 2,
+      "is_high_board": false
+    },
+    {
+      "code": "000062",
+      "name": "深圳华强",
+      "sector": "华为概念",
+      "price": 26.09,
+      "streak": 2,
+      "is_high_board": false
+    },
+    {
+      "code": "002388",
+      "name": "新亚制程",
+      "sector": "华为概念",
+      "price": 6.18,
+      "streak": 2,
+      "is_high_board": false
+    }
+  ],
+  "last_update": "20261203"
 }
