@@ -8,15 +8,6 @@
     "peak_price": 0.0
   },
   "current_phase": "低位试错期",
-  "dragon_candidates": [
-    {
-      "code": "603112",
-      "name": "华翔股份",
-      "sector": "机器人概念",
-      "price": 19.18,
-      "streak": 2,
-      "is_high_board": false
-    }
-  ],
-  "last_update": "20261209"
+  "dragon_candidates": [],
+  "last_update": "20261210"
 }
