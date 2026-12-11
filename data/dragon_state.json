@@ -8,6 +8,39 @@
     "peak_price": 0.0
   },
   "current_phase": "低位试错期",
-  "dragon_candidates": [],
-  "last_update": "20261210"
+  "dragon_candidates": [
+    {
+      "code": "002017",
+      "name": "东信和平",
+      "sector": "国企改革",
+      "price": 15.8,
+      "streak": 2,
+      "is_high_board": false
+    },
+    {
+      "code": "000888",
+      "name": "峨眉山Ａ",
+      "sector": "国企改革",
+      "price": 13.11,
+      "streak": 2,
+      "is_high_board": false
+    },
+    {
+      "code": "603357",
+      "name": "设计总院",
+      "sector": "国企改革",
+      "price": 5.9,
+      "streak": 2,
+      "is_high_board": false
+    },
+    {
+      "code": "600749",
+      "name": "西藏旅游",
+      "sector": "西部大开发",
+      "price": 12.91,
+      "streak": 2,
+      "is_high_board": false
+    }
+  ],
+  "last_update": "20261211"
 }
